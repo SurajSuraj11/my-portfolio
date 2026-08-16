@@ -7,6 +7,7 @@ export default function Contact() {
       fontFamily: 'Arial, sans-serif',
       padding: '2rem'
     }}>
+      {/* NAVIGATION */}
       <nav style={{
         display: 'flex',
         justifyContent: 'space-between',
@@ -19,12 +20,14 @@ export default function Contact() {
         </h2>
         <div style={{ display: 'flex', gap: '2rem' }}>
           <a href="/" style={{ color: 'white', textDecoration: 'none' }}>Home</a>
+          <a href="/services" style={{ color: 'white', textDecoration: 'none' }}>Services</a>
           <a href="/portfolio" style={{ color: 'white', textDecoration: 'none' }}>Portfolio</a>
           <a href="/blog" style={{ color: 'white', textDecoration: 'none' }}>Blog</a>
           <a href="/contact" style={{ color: '#667eea', textDecoration: 'none' }}>Contact</a>
         </div>
       </nav>
 
+      {/* CONTACT CONTENT */}
       <div style={{
         display: 'flex',
         justifyContent: 'center',
@@ -77,6 +80,10 @@ export default function Contact() {
             </div>
           </div>
         </div>
+
+        <p style={{ marginTop: '3rem', opacity: 0.6, fontSize: '0.9rem' }}>
+          I'll get back to you as soon as possible! 🙌
+        </p>
       </div>
     </div>
   );

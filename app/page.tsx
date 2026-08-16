@@ -18,14 +18,15 @@ export default function Home() {
           Suraj<span style={{ color: '#667eea' }}>.</span>
         </h2>
         <div style={{ display: 'flex', gap: '2rem' }}>
-          <a href="/" style={{ color: 'white', textDecoration: 'none' }}>Home</a>
+          <a href="/" style={{ color: '#667eea', textDecoration: 'none' }}>Home</a>
+          <a href="/services" style={{ color: 'white', textDecoration: 'none' }}>Services</a>
           <a href="/portfolio" style={{ color: 'white', textDecoration: 'none' }}>Portfolio</a>
           <a href="/blog" style={{ color: 'white', textDecoration: 'none' }}>Blog</a>
           <a href="/contact" style={{ color: 'white', textDecoration: 'none' }}>Contact</a>
         </div>
       </nav>
 
-      {/* HERO SECTION WITH PHOTO */}
+      {/* HERO SECTION */}
       <div style={{
         display: 'flex',
         justifyContent: 'center',
@@ -35,7 +36,6 @@ export default function Home() {
         textAlign: 'center',
         padding: '2rem'
       }}>
-        {/* YOUR PHOTO */}
         <img 
           src="/profile.jpg" 
           alt="Suraj" 
@@ -47,7 +47,6 @@ export default function Home() {
             border: '4px solid #667eea'
           }} 
         />
-        
         <h1 style={{ fontSize: '4rem', marginBottom: '1rem' }}>
           Hey, I'm Suraj 👋
         </h1>
